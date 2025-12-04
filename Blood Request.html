@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Request Form</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .nav-link {
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #d6001c;         /* Red hover color */
+  text-decoration: underline;  /* Optional: underline effect */
+}
+
+/* Active link style */
+.nav-link.active {
+  color: #d6001c;
+  font-weight: bold;
+  border-bottom: 2px solid #d6001c;
+}
+
+  </style>
+</head>
+<body>
+
+ <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="#">
+        <span class="fs-4">🩸 Blood Donor</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link  fw-bold fs-6" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link fs-6 fw-bold" href="./find-doner.html">Find Donor</a></li>
+          <li class="nav-item"><a class="nav-link fs-6 fw-bold" href="./Blood Request.html">Blood Request</a></li>
+          <li class="nav-item"><a class="nav-link fs-6 fw-bold" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link fs-6 fw-bold" href="./contact.html">Contact</a></li>
+        </ul>
+        <a href="./sign-in.html" class="btn btn-outline-danger ms-3 fw-bold">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Request Form -->
+  <div class="container my-5">
+    <div class="card shadow p-4">
+      <h3 class="text-danger fw-bold">Request Information</h3>
+      <p class="text-muted">
+        Fill out the form to request blood for yourself or someone in need. Provide key details like blood type, 
+        number of units, hospital, and urgency. Every request is handled with care and confidentiality.
+      </p>
+
+      <form>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Patient Name</label>
+            <input type="text" class="form-control" placeholder="Type your full name...">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Patient Age</label>
+            <input type="number" class="form-control" placeholder="Type patient age...">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Gender</label>
+            <select class="form-select">
+              <option selected disabled>Select Gender</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Blood Group</label>
+            <select class="form-select">
+              <option selected disabled>Select Blood Group</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+              <option>O+</option>
+              <option>O-</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Amount</label>
+            <input type="text" class="form-control" placeholder="Type amount">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Date of Donation</label>
+            <input type="date" class="form-control">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Condition</label>
+            <select class="form-select">
+              <option selected disabled>Select Condition</option>
+              <option>Emergency</option>
+              <option>Urgent</option>
+              <option>Normal</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Contact Number</label>
+            <input type="text" class="form-control" placeholder="Type your contact number">
+          </div>
+          <div class="mb-3">
+  <label for="map" class="form-label">Location</label>
+  <input type="text" class="form-control mb-2" placeholder="Type location...">
+  
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.902231357955!2d90.39146371498183!3d23.750885984589166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b89d456abcd1%3A0x123456789abcdef!2sDhaka!5e0!3m2!1sen!2sbd!4v1600000000000"
+    width="100%"
+    height="300"
+    style="border:0; border-radius: 8px;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+  ></iframe>
+</div>
+
+        </div>
+        <button type="submit" class="btn btn-danger mt-4">Submit Request</button>
+      </form>
+    </div>
+  </div>
+
+   <footer class="bg-light text-dark pt-5 pb-4">
+  <div class="container text-md-left">
+    <div class="row">
+      <!-- Logo and Description -->
+      <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">
+           <span class="fs-4">🩸 Blood Donor</span>
+        </h5>
+        <p>
+          Your blood can save lives. Every donation helps patients in emergencies, surgeries, and cancer treatments...
+        </p>
+        <p><i class="bi bi-envelope-fill text-danger me-2"></i>Email: info@bloodDonor.com</p>
+        <p><i class="bi bi-telephone-fill text-danger me-2"></i>Phone: ‪+880 1613 727 212‬</p>
+        <p><i class="bi bi-geo-alt-fill text-danger me-2"></i>Location: khulna, Bangladesh</p>
+      </div>
+
+      <!-- Information Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase fw-bold mb-4 border-bottom border-danger w-50">Information<br>Links</h6>
+        <p><a href="./index.html" class="text-dark text-decoration-none">Home</a></p>
+        <p><a href="./about.html" class="text-dark text-decoration-none">About Us</a></p>
+        <p><a href="./contact.html" class="text-dark text-decoration-none">Contact</a></p>
+      </div>
+      <!-- Important Links -->
+      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase fw-bold mb-4 border-bottom border-danger w-50">Important<br>Links</h6>
+        <p><a href="./Blood Request.html" class="text-dark text-decoration-none">Request Blood</a></p>
+        <p><a href="./Blood Request.html" class="text-dark text-decoration-none">Donate Blood</a></p>
+        <p><a href="#" class="text-dark text-decoration-none">Find Donors</a></p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase fw-bold mb-4 border-bottom border-danger w-50">Social<br>Links</h6>
+        <p><a href="https://www.facebook.com/groups/841475800747377">Facebook</a></p>
+        <p><a href="https://www.google.com/search?q=twitter&sca_esv=d2ab6361f8823ac8&rlz=1C1VDKB_enBD1161BD1161&sxsrf=AE3TifM9lyyOItB5JbzS7aCjpFkiNdK2Bw%3A1758818772405&ei=1HHVaKTDGKeaseMP8ou9gQw&ved=0ahUKEwik_ZzBrvSPAxUnTWwGHfJFL8AQ4dUDCBA&uact=5&oq=twitter&gs_lp=Egxnd3Mtd2l6LXNlcnAiB3R3aXR0ZXIyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyDRAAGIAEGLADGEMYigUyDRAAGIAEGLADGEMYigVIgrsDUABYAHACeAGQAQCYAQCgAQCqAQC4AQPIAQCYAgKgAmeYAwCIBgGQBgqSBwEyoAcAsgcAuAcAwgcHMi0xLjYtMcgHZA&sclient=gws-wiz-serp">Twitter</a></p>
+        <a href="https://www.google.com/search?q=instagram&rlz=1C1VDKB_enBD1161BD1161&oq=instagram&gs_lcrp=EgZjaHJvbWUyFAgAEEUYORhDGIMBGLEDGIAEGIoFMg0IARAAGIMBGLEDGIAEMhIIAhAAGEMYgwEYsQMYgAQYigUyDQgDEAAYsQMYgAQYigUyCggEEAAYsQMYgAQyDQgFEAAYgwEYsQMYgAQyBwgGEAAYgAQyBggHEAUYQNIBCDkzNTJqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8">Instagram</a>
+      </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

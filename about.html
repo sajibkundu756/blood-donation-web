@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Blood Donation</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    .nav-link {
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #d6001c;         /* Red hover color */
+  text-decoration: underline;  /* Optional: underline effect */
+}
+
+/* Active link style */
+.nav-link.active {
+  color: #d6001c;
+  font-weight: bold;
+  border-bottom: 2px solid #d6001c;
+}
+
+  </style>
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="#">
+        <span class="fs-4">🩸 Blood Donor</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link  fw-bold fs-6" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link fs-6 fw-bold" href="./find-doner.html">Find Donor</a></li>
+          <li class="nav-item"><a class="nav-link fs-6 fw-bold" href="./Blood Request.html">Blood Request</a></li>
+          <li class="nav-item"><a class="nav-link fs-6 fw-bold" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link fs-6 fw-bold" href="./contact.html">Contact</a></li>
+        </ul>
+        <a href="./sign-in.html" class="btn btn-outline-danger ms-3 fw-bold">Sign In</a>
+      </div>
+    </div>
+  </nav>
+  <div class="container py-5">
+    <h1 class="text-center bg-danger mb-4 fw-bold text-white pb-3 pt-3 fs-3">About Blood Donation</h1>
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="image.png" 
+             alt="Blood Donation" class="img-fluid rounded shadow" />
+      </div>
+      <div class="col-md-6">
+        <h3>Why Blood Donation Matters?</h3>
+        <p>Blood donation is a lifesaving gift that helps patients in need of urgent care. 
+           It is a simple, safe, and quick process where a donor gives blood to help save others.</p>
+
+        <h5>Our Mission</h5>
+        <p>To raise awareness about the importance of voluntary blood donation 
+           and to build a strong community of donors who regularly contribute to saving lives.</p>
+
+        <h5>Who Can Donate?</h5>
+        <ul>
+            <li>Healthy individuals aged 18-65</li>
+          <li>Weighing at least 50 kg</li>
+          <li>Without any recent infections or chronic illnesses</li>
+        </ul>
+
+        <a href="donate.html" class="btn btn-danger mt-3">Become a Donor</a>
+      </div>
+    </div>
+  </div>
+  <footer class="bg-light text-dark pt-5 pb-4">
+  <div class="container text-md-left">
+    <div class="row">
+      <!-- Logo and Description -->
+      <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">
+           <span class="fs-4">🩸 Blood Donor</span>
+        </h5>
+        <p>
+          Your blood can save lives. Every donation helps patients in emergencies, surgeries, and cancer treatments...
+        </p>
+        <p><i class="bi bi-envelope-fill text-danger me-2"></i>Email: info@bloodDonor.com</p>
+        <p><i class="bi bi-telephone-fill text-danger me-2"></i>Phone: ‪+880 1613 727 212‬</p>
+        <p><i class="bi bi-geo-alt-fill text-danger me-2"></i>Location: khulna, Bangladesh</p>
+      </div>
+
+      <!-- Information Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase fw-bold mb-4 border-bottom border-danger w-50">Information<br>Links</h6>
+        <p><a href="./index.html" class="text-dark text-decoration-none">Home</a></p>
+        <p><a href="./about.html" class="text-dark text-decoration-none">About Us</a></p>
+        <p><a href="./contact.html" class="text-dark text-decoration-none">Contact</a></p>
+      </div>
+      <!-- Important Links -->
+      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase fw-bold mb-4 border-bottom border-danger w-50">Important<br>Links</h6>
+        <p><a href="./Blood Request.html" class="text-dark text-decoration-none">Request Blood</a></p>
+        <p><a href="./Blood Request.html" class="text-dark text-decoration-none">Donate Blood</a></p>
+        <p><a href="#" class="text-dark text-decoration-none">Find Donors</a></p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase fw-bold mb-4 border-bottom border-danger w-50">Social<br>Links</h6>
+        <p><a href="https://www.facebook.com/groups/841475800747377">Facebook</a></p>
+        <p><a href="https://www.google.com/search?q=twitter&sca_esv=d2ab6361f8823ac8&rlz=1C1VDKB_enBD1161BD1161&sxsrf=AE3TifM9lyyOItB5JbzS7aCjpFkiNdK2Bw%3A1758818772405&ei=1HHVaKTDGKeaseMP8ou9gQw&ved=0ahUKEwik_ZzBrvSPAxUnTWwGHfJFL8AQ4dUDCBA&uact=5&oq=twitter&gs_lp=Egxnd3Mtd2l6LXNlcnAiB3R3aXR0ZXIyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyDRAAGIAEGLADGEMYigUyDRAAGIAEGLADGEMYigVIgrsDUABYAHACeAGQAQCYAQCgAQCqAQC4AQPIAQCYAgKgAmeYAwCIBgGQBgqSBwEyoAcAsgcAuAcAwgcHMi0xLjYtMcgHZA&sclient=gws-wiz-serp">Twitter</a></p>
+        <a href="https://www.google.com/search?q=instagram&rlz=1C1VDKB_enBD1161BD1161&oq=instagram&gs_lcrp=EgZjaHJvbWUyFAgAEEUYORhDGIMBGLEDGIAEGIoFMg0IARAAGIMBGLEDGIAEMhIIAhAAGEMYgwEYsQMYgAQYigUyDQgDEAAYsQMYgAQYigUyCggEEAAYsQMYgAQyDQgFEAAYgwEYsQMYgAQyBwgGEAAYgAQyBggHEAUYQNIBCDkzNTJqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8">Instagram</a>
+      </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

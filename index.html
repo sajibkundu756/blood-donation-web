@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donor</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+   .nav-link {
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #d6001c;         /* Red hover color */
+  text-decoration: underline;  /* Optional: underline effect */
+}
+
+/* Active link style */
+.nav-link.active {
+  color: #d6001c;
+  font-weight: bold;
+  border-bottom: 2px solid #d6001c;
+}
+
+.hover-card {
+  transition: 0.3s ease;
+}
+
+.hover-card:hover {
+  background-color: #f16e98; /* light red background */
+  color: #fcfbfb; /* red text */
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgb(255, 253, 253);
+}
+
+.hover-card:hover h5 {
+  color: #faf9f9; /* title red */
+}
+
+.hover-card:hover p {
+  color: #fdf9f9; /* text red */
+}
+.card h3{
+  text-align: center;
+}
+.img2{
+  border-radius: 20px;
+    height: 410px;
+    width: 1000px;
+    /* justify-content: center; */
+    /* align-items: center; */
+    margin-left: 230px;
+}
+.pc{
+  width: 125%;
+}
+</style>
+
+</head>
+<body>
+  
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="#">
+        <span class="fs-4">🩸 Blood Donor</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link  fw-bold fs-6" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link  fw-bold fs-6" href="./find-doner.html">Find Donor</a></li>
+          <li class="nav-item"><a class="nav-link  fs-6 fw-bold" href="./Blood Request.html">Blood Request</a></li>
+          <li class="nav-item"><a class="nav-link  fs-6 fw-bold" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link  fs-6 fw-bold" href="./contact.html">Contact</a></li>
+        </ul>
+        <a href="./sign-in.html" class="btn btn-outline-danger ms-3 fw-bold">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+<!-- Hero Section -->
+<section class="py-5 bg-light">
+  <div class="container d-flex align-items-center justify-content-between">
+    <div class="col-md-6">
+      <h1 class="fw-bold">One <span class="text-danger">Drop</span> Can Save a Life</h1>
+      <p class="fs-3 text-muted">
+        Thousands of patients depend on blood donations every day. Your generosity can bring hope to accident victims,
+        cancer patients, and newborns. One movement and someone’s lifetime.
+      </p>
+      <a href="./Blood Request.html" class="btn btn-danger me-2">Blood Request</a>
+      <a href="./find-doner.html" class="btn btn-outline-danger">Donate Blood</a>
+    </div>
+    <div class="col-md-5 text-center">
+      <img  src="image.png" alt="Blood Donation" class="pc">
+    </div>
+  </div>
+</section>
+<!--servicess-->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-2">Our <span class="text-danger">Services</span></h2>
+    <p class="text-muted mb-5">
+      From blood donor matching to emergency response and ambulance support, we ensure every drop and every second counts.
+    </p>
+    
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-3">
+        <a href="#" class="text-decoration-none service-card">
+          <div class="card h-100 shadow-sm border-0 p-3 text-center hover-card">
+            <img src="pic1.PNG" alt="Smart Matching System" class="card-img-top mx-auto" style="width:80px;">
+            <div class="card-body">
+              <h5 class="fw-bold">Smart Matching System</h5>
+              <p class="text-muted small">Automatically connects patients with suitable donors based on blood type, location, and eligibility.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-3">
+        <a href="#" class="text-decoration-none service-card">
+          <div class="card h-100 shadow-sm border-0 p-3 text-center hover-card">
+            <img src="pic2.PNG" alt="Emergency Blood" class="card-img-top mx-auto" style="width:80px;">
+            <div class="card-body">
+              <h5 class="fw-bold">Emergency Blood</h5>
+              <p class="text-muted small">Alerts nearby eligible donors to respond quickly in emergencies.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-3">
+        <a href="#" class="text-decoration-none service-card">
+          <div class="card h-100 shadow-sm border-0 p-3 text-center hover-card">
+            <img src="pic3.PNG" alt="Blood Donor" class="card-img-top mx-auto" style="width:80px;">
+            <div class="card-body">
+              <h5 class="fw-bold">Blood Donor</h5>
+              <p class="text-muted small">Provide your details & be ready to help someone in need when it matters most.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-3">
+        <a href="#" class="text-decoration-none service-card">
+          <div class="card h-100 shadow-sm border-0 p-3 text-center hover-card">
+            <img src="pic4.PNG" alt="Ambulance Service" class="card-img-top mx-auto" style="width:80px;">
+            <div class="card-body">
+              <h5 class="fw-bold">Ambulance Service</h5>
+              <p class="text-muted small">Immediately alerts nearby donors to respond quickly.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Find Donor Section -->
+
+      <div class="col-md-6">
+        <img class="img2" src="pic5.PNG" alt="Blood Bags">
+      </div>
+      <section id="donate" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center  bg-danger text-white pt-3 pb-3 section-title mb-4">Donor Registration</h2>
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="name" required />
+                </div>
+                <div class="col-md-6">
+                    <label for="blood" class="form-label">Blood Group</label>
+                    <select class="form-select" id="blood" required>
+                        <option selected disabled value="">Choose...</option>
+                        <option>A+</option>
+                        <option>B+</option>
+                        <option>O+</option>
+                        <option>AB+</option>
+                        <option>A-</option>
+                        <option>B-</option>
+                        <option>O-</option>
+                        <option>AB-</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="phone" class="form-label">Phone</label>
+                    <input type="tel" class="form-control" id="phone" required />
+                </div>
+                <div class="col-md-6">
+                    <label for="location" class="form-label">Location</label>
+                    <input type="text" class="form-control" id="location" required />
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-danger">Register Now</button>
+                </div>
+            </form>
+            </div>
+            </section>
+           </div>  
+
+<!-- Blood Request Section -->
+<section class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h3 class="fw-bold text-danger">Blood Request</h3>
+        <p>
+          If you or a loved one is in need of blood, or if you'd like to help others by becoming a donor, please fill out the request form. Our team will carefully review your submission and reach out to you as soon as possible. Every request and every donation brings hope — thank you for being part of this life-saving effort
+        </p>
+      </div>
+      <div class="col-md-6">
+        <img src="c..png" alt="Blood Request" width="500" class="img-fluid rounded shadow">
+      </div>
+    </div>
+  </div>
+</section>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- মূল কনটেন্ট -->
+   
+  <main class="flex-fill">
+    <section class="py-5 text-center">
+      <h2 class="fw-bold">A Network of Heroes forCritical Blood Needs</h2>
+      <p class="text-muted">Whether it’s an emergency or planned surgery...</p>
+      <div class="row justify-content-center mt-4">
+        <div class="col-6 col-md-3">
+          <h4 class="fw-bold">120</h4>
+          <p class="text-muted mb-0">Donors</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="fw-bold">85</h4>
+          <p class="text-muted mb-0">Clinics</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="fw-bold">230</h4>
+          <p class="text-muted mb-0">Transfusions</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ফুটার -->
+  <footer class="bg-light text-dark pt-5 pb-4">
+  <div class="container text-md-left">
+    <div class="row">
+      <!-- Logo and Description -->
+      <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">
+           <span class="fs-4">🩸 Blood Donor</span>
+        </h5>
+        <p>
+          Your blood can save lives. Every donation helps patients in emergencies, surgeries, and cancer treatments...
+        </p>
+        <p><i class="bi bi-envelope-fill text-danger me-2"></i>Email: info@bloodDonor.com</p>
+        <p><i class="bi bi-telephone-fill text-danger me-2"></i>Phone: ‪+880 1613 727 212‬</p>
+        <p><i class="bi bi-geo-alt-fill text-danger me-2"></i>Location: khulna, Bangladesh</p>
+      </div>
+
+      <!-- Information Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase fw-bold mb-4 border-bottom border-danger w-50">Information<br>Links</h6>
+        <p><a href="./index.html" class="text-dark text-decoration-none">Home</a></p>
+        <p><a href="./about.html" class="text-dark text-decoration-none">About Us</a></p>
+        <p><a href="./contact.html" class="text-dark text-decoration-none">Contact</a></p>
+      </div>
+
+      <!-- Important Links -->
+      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase fw-bold mb-4 border-bottom border-danger w-50">Important<br>Links</h6>
+        <p><a href="./Blood Request.html" class="text-dark text-decoration-none">Request Blood</a></p>
+        <p><a href="./Blood Request.html" class="text-dark text-decoration-none">Donate Blood</a></p>
+        <p><a href="#" class="text-dark text-decoration-none">Find Donors</a></p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase fw-bold mb-4 border-bottom border-danger w-50">Social<br>Links</h6>
+        <p><a href="https://www.facebook.com/groups/841475800747377">Facebook</a></p>
+        <p><a href="https://www.google.com/search?q=twitter&sca_esv=d2ab6361f8823ac8&rlz=1C1VDKB_enBD1161BD1161&sxsrf=AE3TifM9lyyOItB5JbzS7aCjpFkiNdK2Bw%3A1758818772405&ei=1HHVaKTDGKeaseMP8ou9gQw&ved=0ahUKEwik_ZzBrvSPAxUnTWwGHfJFL8AQ4dUDCBA&uact=5&oq=twitter&gs_lp=Egxnd3Mtd2l6LXNlcnAiB3R3aXR0ZXIyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyChAAGLADGNYEGEcyDRAAGIAEGLADGEMYigUyDRAAGIAEGLADGEMYigVIgrsDUABYAHACeAGQAQCYAQCgAQCqAQC4AQPIAQCYAgKgAmeYAwCIBgGQBgqSBwEyoAcAsgcAuAcAwgcHMi0xLjYtMcgHZA&sclient=gws-wiz-serp">Twitter</a></p>
+        <a href="https://www.google.com/search?q=instagram&rlz=1C1VDKB_enBD1161BD1161&oq=instagram&gs_lcrp=EgZjaHJvbWUyFAgAEEUYORhDGIMBGLEDGIAEGIoFMg0IARAAGIMBGLEDGIAEMhIIAhAAGEMYgwEYsQMYgAQYigUyDQgDEAAYsQMYgAQYigUyCggEEAAYsQMYgAQyDQgFEAAYgwEYsQMYgAQyBwgGEAAYgAQyBggHEAUYQNIBCDkzNTJqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8">Instagram</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
